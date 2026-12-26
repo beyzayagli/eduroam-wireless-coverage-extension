@@ -1,0 +1,60 @@
+\pdfbookmark[1]{Baslik1}{baslik1}
+
+\chapter[BÖLÜMÜ TANITAN KISA ANA BAŞLIK]{ BURADA BÖLÜME AİT ANA BAŞLIĞIN UZUN HALİ YAZILIR}\label{chap:baslik1} % [BÖLÜMÜ TANITAN KISA BAŞLIK]{ BURADA BÖLÜME AİT BAŞLIĞIN UZUN HALİ YAZILIR} İki başlık eğer taşma yaratmıyorsa aynı kullanılabilir.
+Bu bölümde çalışmada kullanılan materyal ile ilgili açıklamalar yapılacaktır.Bölüm altında gerekli alt başlıklar aşağıda verildiği biçimde raporunuza uygun biçimde oluşturulmalıdır. \ref{sec:altbaslik1} bölümünde birinci dereceden altbaşlık gerektiren bir konu , \ref{sec:altbaslik2} bölümünde ise ikinci dereceden altbaşlık içeren bir konu anlatılmaktadır. Bu referanslar görüldüğü üzere etiketler ile otomatik verilmiştir.
+
+
+\section{Birinci Derece AltBaşlık}\label{sec:altbaslik1}
+Verilen tablolar ve şekiller mutlaka aşağıdaki örnek formata uygun biçimde yapılmalıdır. Tablolar, şekiller ve formüllerden mutlaka metin içerisinde bahsedilmelidir. Örnek kullanım: Şekil \ref{fig:graph1},  Ondokuz Mayıs Üniversitesi logosudur.
+% Şekil ekleme 
+\begin{figure}[h!]
+\centering
+\scalebox{0.5}[0.5]{\includegraphics{resim/2.jpg}}
+\caption{Ondokuz Mayıs Üniversitesi logosu}
+\label{fig:graph1}
+ \end{figure}
+%h dökümanda şekil ortamının oluşturulduğu yer (here)
+%t dökümanda şekil ortamının oluşturulduğu sayfanın en üstü (top)
+%b dökümanda şekil ortamının oluşturulduğu sayfanın en altı (bottom)
+%p dökümanda şekil ortamının oluşturulduğu sayfada yazı olmayan yere 
+
+Pellentesque posuere vitae justo id venenatis. Ut non purus quis purus molestie faucibus nec eu nisl. Curabitur nulla nunc, venenatis a volutpat vel, pulvinar rutrum diam. Ut non fringilla nunc. Duis orci mauris, scelerisque in consequat a, dapibus dignissim tellus. Donec non eleifend justo. Phasellus at rutrum magna. Aenean dictum rhoncus erat. Aenean tristique velit quam, nec finibus risus volutpat pellentesque. Phasellus vulputate velit a urna placerat, in ultricies diam mattis. In ut enim tellus.
+\subsection{İkinci Derece AltBaşlık} \label{sec:altbaslik2}
+\begin{figure}[h!]
+\centering
+%\scalebox{rx}[ry]{dosya}
+%Grafigi rx ve ry oranlarında yatay ve dikey yönde küçültür.
+\scalebox{0.4}[0.4]{\includegraphics{resim/omulogotr.jpg}}
+\caption{Ondokuz Mayıs Üniversitesi logosu}
+\label{fig:graph2}
+ \end{figure}
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ante eu neque pharetra vestibulum. In fringilla metus non mattis cursus. Nunc porta dui ac velit maximus, sit amet dapibus diam semper. Sed quis tincidunt nunc. Curabitur ac auctor tellus, a iaculis purus. Vestibulum quis laoreet risus, at aliquet ipsum. Ut ultricies nibh lectus, in auctor dui gravida ut. Fusce vitae cursus tellus, non vehicula arcu. Morbi nec congue nisl, vel egestas diam. Integer vel molestie justo. Pellentesque auctor blandit nulla, eu dictum arcu cursus vitae. Vivamus id lacus fermentum, euismod sapien eu, venenatis dui. In hac habitasse platea dictumst. Fusce diam tortor, ultrices sed tempus a, tincidunt ac felis.
+
+Pellentesque posuere vitae justo id venenatis. Ut non purus quis purus molestie faucibus nec eu nisl. Curabitur nulla nunc, venenatis a volutpat vel, pulvinar rutrum diam. Ut non fringilla nunc. Duis orci mauris, scelerisque in consequat a, dapibus dignissim tellus. Donec non eleifend justo. Phasellus at rutrum magna. Aenean dictum rhoncus erat. Aenean tristique velit quam, nec finibus risus volutpat pellentesque. Phasellus vulputate velit a urna placerat, in ultricies diam mattis. In ut enim tellus.
+\subsection{Üçüncü Derece AltBaşlık}\label{sec:altbaslik3}
+Eşitlik yazmak için Eşitlik (\ref{eq:1}) ile verilen  biçim kullanılır ve metinde bu biçimde bahsedilmelidir.
+
+\begin{align} \label{eq:1}
+	\begin{split}
+	(x+y)^3 	&= (x+y)^2(x+y)\\
+					&=(x^2+2xy+y^2)(x+y)\\
+					&=(x^3+2x^2y+xy^2) + (x^2y+2xy^2+y^3)\\
+					&=x^3+3x^2y+3xy^2+y^3
+	\end{split}					
+\end{align}
+
+Eşitlik yaratmak için linkten yararlanabilirsiniz.
+
+https://www.codecogs.com/latex/eqneditor.php
+
+Örnek kullanım Eşitlik (\ref{eq:2}),(\ref{eq:3}) ile verilmiştir.
+\begin{align}\label{eq:2}
+	A = 
+	\begin{bmatrix}
+	A_{11} & A_{21} \\
+  	A_{21} & A_{22}
+	\end{bmatrix}
+\end{align}
+\begin{equation} \label{eq:3}
+    Y=\sum_{x=1}^{10}{10x^2+5x}
+\end{equation}
